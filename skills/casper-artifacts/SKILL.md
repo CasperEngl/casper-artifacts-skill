@@ -56,4 +56,4 @@ Reuse the original key and author account to update both files together. The fir
 
 ## Verify delivery
 
-Read JSON from stdout only on success. If a publish result is uncertain, check `artifact list` before retrying to avoid duplicate pages. Verify the final title, audience and revision with `artifact inspect "$ID"`. Return the URL, ID and who can view it. Include `markdownUrl` for reviews.
+Capture stdout through a pipe for JSON, or pass `--json` in a terminal on CLI 0.2.1 or later. Parse the result only on success. If a publish result is uncertain, check `artifact list` before retrying to avoid duplicate pages. Verify the final title, audience and revision with `artifact inspect "$ID"`. Return the URL, ID and who can view it. Include `markdownUrl` for reviews.
