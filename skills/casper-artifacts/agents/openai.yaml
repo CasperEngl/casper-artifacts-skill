@@ -1,0 +1,4 @@
+interface:
+  display_name: "Casper Artifacts"
+  short_description: "Publish and update HTML pages with the artifact CLI"
+  default_prompt: "Use $casper-artifacts to check and privately publish my HTML page, then return its link."
